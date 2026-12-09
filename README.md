@@ -24,8 +24,8 @@ Then reload: `source ~/.zshrc`
 Clone the repo and source the plugin file from `.zshrc`:
 
 ```bash
-git clone https://github.com/mskadu/zsh-opencode-plugin.git ~/.zsh-opencode-plugin
-echo 'source ~/.zsh-opencode-plugin/opencode/opencode.plugin.zsh' >> ~/.zshrc
+git clone https://github.com/emamut/omz-opencode-plugin.git ~/.zsh-opencode-plugin
+echo 'source ~/.zsh-opencode-plugin/opencode.plugin.zsh' >> ~/.zshrc
 source ~/.zshrc
 ```
 
@@ -206,4 +206,4 @@ opencode completion zsh > "$ZSH_CACHE_DIR/completions/_opencode"
 
 ## License
 
-MIT — see [LICENSE](../LICENSE)
+MIT — see [LICENSE](LICENSE)
