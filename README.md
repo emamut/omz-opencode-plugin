@@ -9,15 +9,23 @@ Zsh plugin for the [opencode](https://opencode.ai) AI coding agent. Compatible w
 
 ## Installation
 
-### Oh My Zsh
+1. Clone this repository into your Oh My Zsh `custom/plugins` directory:
 
-Add `opencode` to your plugins array in `.zshrc`:
+```
+git clone https://github.com/emamut/omz-opencode-plugin ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/opencode
+```
 
-```zsh
+2. Add `opencode` to the `plugins` array in your `~/.zshrc`:
+
+```
 plugins=(... opencode)
 ```
 
-Then reload: `source ~/.zshrc`
+3. Reload your shell:
+
+```
+exec zsh
+```
 
 ### Standalone (source directly)
 
@@ -203,6 +211,25 @@ If completions are missing or outdated, regenerate them manually:
 ```bash
 opencode completion zsh > "$ZSH_CACHE_DIR/completions/_opencode"
 ```
+
+## Custom Aliases (OMZ Custom)
+
+You can add your own aliases to `~/.oh-my-zsh/custom/aliases.zsh` (or any file in `$ZSH_CUSTOM`) to extend the plugin.
+
+| Alias | Command | Description |
+| --- | --- | --- |
+| `git vlone` | `git clone --depth 1` | Shallow clone a repository (faster, less history) |
+
+To enable, create the file if it doesn't exist and add your aliases:
+
+```bash
+# ~/.oh-my-zsh/custom/aliases.zsh
+alias git-vlone='git clone --depth 1'
+```
+
+Then reload: `source ~/.zshrc`
+
+> **Tip:** The `vlone` name comes from "very light clone" — a shallow clone that downloads only the latest commit.
 
 ## License
 
